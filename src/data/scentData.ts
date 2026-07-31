@@ -91,7 +91,7 @@ export const SCENT_AUDIT_SAMPLES: ScentAuditSample[] = [
     aiVersion: 'A complex tapestry of emotions washed over Lyra as Alpha Blake stepped into the dimly lit hallway. His sapphire eyes gleamed with an intricate intensity, serving as a testament to his dominance over the Bloodmoon pack. Ultimately, Lyra knew that delving deeper into his dark secrets would lead to danger, yet a surge of undeniable passion bound them together.',
     scentScore: 94,
     flaggedWords: ['complex tapestry', 'washed over', 'sapphire eyes', 'intricate', 'testament to', 'Ultimately', 'delving deeper', 'surge of'],
-    humanVersion: 'The floorboards creaked before Blake even opened his mouth. Lyra pressed her spine against the damp concrete wall, watching his shadow stretch across the hallway. His eyes weren\'t human—they held that dull silver shine wolves get right before a kill. She swallowed down the taste of iron. One wrong breath, and he\'d smell the fear on her collarbone.',
+    humanVersion: 'The floorboards creaked before Blake even opened his mouth. Lyra pressed her spine against the damp concrete wall, watching his shadow stretch across the hallway. His eyes weren\'t human: they held that dull silver shine wolves get right before a kill. She swallowed down the taste of iron. One wrong breath, and he\'d smell the fear on her collarbone.',
     editorVerdict: 'REJECTED: "AI Scent detected in opening 30 seconds. Robotic cadence, gemstone eyes, preachy summary at end."'
   },
   {

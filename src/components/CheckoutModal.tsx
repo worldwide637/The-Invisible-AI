@@ -284,7 +284,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({ isOpen, onClose })
                 ) : (
                   <>
                     <span>
-                      Complete Purchase ({currency === 'NGN' ? '₦35,000' : '$27.00'})
+                      Complete Purchase ({currency === 'NGN' ? '₦9,800' : '$10.00'})
                     </span>
                     <ArrowRight className="w-4 h-4" />
                   </>

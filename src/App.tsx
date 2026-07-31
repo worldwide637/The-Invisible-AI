@@ -81,15 +81,8 @@ export default function App() {
 
           <div className="flex items-center gap-3">
             <button
-              onClick={() => setIsBlueprintOpen(true)}
-              className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-300 hover:text-[#22c55e] bg-[#15171B] border border-slate-800 px-3 py-1.5 rounded-lg transition-all cursor-pointer"
-            >
-              <Eye className="w-3.5 h-3.5 text-[#22c55e]" />
-              <span>Inspect Design Blueprint</span>
-            </button>
-            <button
               onClick={openCheckout}
-              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-black text-slate-950 bg-[#22c55e] hover:bg-[#1eb054] px-4 py-1.5 rounded-lg transition-all cursor-pointer shadow-[0_0_15px_rgba(34,197,94,0.3)]"
+              className="inline-flex items-center gap-1.5 text-xs font-black text-slate-950 bg-[#22c55e] hover:bg-[#1eb054] px-4 py-1.5 rounded-lg transition-all cursor-pointer shadow-[0_0_15px_rgba(34,197,94,0.3)]"
             >
               <span>Get Playbook</span>
               <ArrowRight className="w-3.5 h-3.5" />
@@ -102,7 +95,7 @@ export default function App() {
       <main className="max-w-4xl mx-auto px-4 pt-8 md:pt-12">        {/* SECTION 1: THE MIRROR */}
         <section className="mb-14 text-center md:text-left">
           <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-white leading-[1.05] tracking-tighter mb-6">
-            Stop Chasing <span className="text-[#22c55e]">"Magic Prompts."</span> The Reason Your Stories Are Still Being Rejected Isn't Your AI—It's the Scent.
+            Stop Chasing <span className="text-[#22c55e]">"Magic Prompts."</span> The Reason Your Stories Are Still Being Rejected Isn't Your AI: It's the Scent.
           </h1>
 
           <div className="bg-[#15171B] border border-slate-800 rounded-2xl p-6 md:p-8 space-y-4 text-slate-300 leading-relaxed text-sm md:text-base border-l-4 border-l-[#d4af37] shadow-2xl">
@@ -141,7 +134,7 @@ export default function App() {
             </h2>
 
             <p className="text-sm md:text-base text-slate-300 leading-relaxed">
-              The editors at those big USD-paying sites aren't just using software detectors. They are using their eyes. They can spot "AI Scent" from a mile away—the rhythmic monotony, the "Tapestry" metaphors, the robotic summaries at the end of every scene. To them, your work doesn't look like a story. <span className="text-white font-bold underline decoration-red-500 decoration-2">It looks like a textbook.</span>
+              The editors at those big USD-paying sites aren't just using software detectors. They are using their eyes. They can spot "AI Scent" from a mile away: the rhythmic monotony, the "Tapestry" metaphors, the robotic summaries at the end of every scene. To them, your work doesn't look like a story. <span className="text-white font-bold underline decoration-red-500 decoration-2">It looks like a textbook.</span>
             </p>
 
             {/* Live Interactive Scent Auditor Tool */}
@@ -206,7 +199,7 @@ export default function App() {
                 </h2>
 
                 <p className="text-sm md:text-base text-slate-200 leading-relaxed">
-                  This isn't a "prompt course." It's a technical playbook. I've taken everything I learned from the trenches—from the first "Robotic" rejection to the first $1,000 alert—and turned it into a step-by-step system.
+                  This isn't a "prompt course." It's a technical playbook. I've taken everything I learned from the trenches: from the first "Robotic" rejection to the first $1,000 alert, and turned it into a step-by-step system.
                 </p>
 
                 <p className="text-sm md:text-base text-[#22c55e] font-semibold leading-relaxed">
