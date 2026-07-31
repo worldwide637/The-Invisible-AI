@@ -1,0 +1,6 @@
+{
+  "name": "The Invisible AI Ghostwriter",
+  "description": "High-converting mobile-first Bridge Page and interactive playbook for Nigerian fiction freelancers earning in USD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
